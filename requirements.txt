@@ -1,0 +1,56 @@
+# Core Data Engineering
+numpy
+pandas
+openpyxl
+requests
+python-dotenv
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+xgboost
+joblib
+
+# Deep Learning & NLP
+torch
+transformers
+datasets
+sentence-transformers
+nltk
+spacy
+gensim
+
+# LLM & RAG
+openai
+google-genai
+tiktoken
+langchain
+langchain-community
+langchain-text-splitters
+rank-bm25
+ragas
+
+# Document Processing
+pymupdf
+python-docx
+pypdf
+
+# Backend & Database
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+psycopg2-binary
+pgvector
+tenacity
+slowapi
+
+# Testing
+pytest
+httpx
+
+# Utilities
+python-multipart

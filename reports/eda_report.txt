@@ -1,0 +1,47 @@
+ENTERPRISE AI PLATFORM - EDA REPORT
+=============================================
+
+1. DATASET OVERVIEW
+Total Records: 10
+Total Columns: 5
+Column Names: customer_id, name, age, city, annual_revenue
+
+2. MISSING VALUES
+customer_id       0
+name              0
+age               0
+city              0
+annual_revenue    0
+
+3. DUPLICATE RECORDS
+Duplicate Rows: 0
+
+4. NUMERICAL SUMMARY
+             age  annual_revenue
+count  10.000000        10.00000
+mean   30.600000    551000.00000
+std     4.599517    153944.43442
+min    25.000000    350000.00000
+25%    27.250000    427500.00000
+50%    30.000000    540000.00000
+75%    32.750000    642500.00000
+max    40.000000    800000.00000
+
+5. CITY-WISE CUSTOMER COUNT
+city
+Bangalore     1
+Chennai       3
+Coimbatore    2
+Madurai       1
+Salem         1
+Tiruppur      2
+
+6. CITY-WISE REVENUE
+city
+Bangalore      750000
+Chennai       1530000
+Coimbatore    1420000
+Madurai        390000
+Salem          420000
+Tiruppur      1000000
+
