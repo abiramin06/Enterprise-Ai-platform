@@ -1,0 +1,126 @@
+﻿[
+  {
+    "question": "How should attendance exceptions be handled?",
+    "ground_truth": "Attendance exceptions must be reviewed by managers.",
+    "source": "csv_document_01.csv"
+  },
+  {
+    "question": "Who is responsible for reviewing attendance exceptions?",
+    "ground_truth": "Managers must review attendance exceptions.",
+    "source": "csv_document_01.csv"
+  },
+  {
+    "question": "What is the approval requirement for employee leave requests?",
+    "ground_truth": "Leave requests require manager approval.",
+    "source": "csv_document_02.csv"
+  },
+  {
+    "question": "Who approves leave requests?",
+    "ground_truth": "Managers approve leave requests.",
+    "source": "csv_document_02.csv"
+  },
+  {
+    "question": "What must be verified before making payroll changes?",
+    "ground_truth": "Payroll changes require verified employee records.",
+    "source": "csv_document_03.csv"
+  },
+  {
+    "question": "What records are needed for payroll changes?",
+    "ground_truth": "Verified employee records are required for payroll changes.",
+    "source": "csv_document_03.csv"
+  },
+  {
+    "question": "What documentation should invoices match?",
+    "ground_truth": "Invoices must match purchase documentation.",
+    "source": "csv_document_04.csv"
+  },
+  {
+    "question": "What is the key requirement when processing invoices?",
+    "ground_truth": "Invoices must match purchase documentation.",
+    "source": "csv_document_04.csv"
+  },
+  {
+    "question": "What must every customer complaint have?",
+    "ground_truth": "Customer complaints must have an assigned owner.",
+    "source": "csv_document_05.csv"
+  },
+  {
+    "question": "Who should own a customer complaint?",
+    "ground_truth": "Every customer complaint must have an assigned owner.",
+    "source": "csv_document_05.csv"
+  },
+  {
+    "question": "What determines the response workflow for support tickets?",
+    "ground_truth": "Ticket priority determines the response workflow.",
+    "source": "csv_document_06.csv"
+  },
+  {
+    "question": "Why is ticket priority important?",
+    "ground_truth": "Ticket priority determines the response workflow.",
+    "source": "csv_document_06.csv"
+  },
+  {
+    "question": "What should happen after a sales opportunity is identified?",
+    "ground_truth": "Sales opportunities require a next action.",
+    "source": "csv_document_07.csv"
+  },
+  {
+    "question": "What is required for every sales opportunity?",
+    "ground_truth": "A next action is required for each sales opportunity.",
+    "source": "csv_document_07.csv"
+  },
+  {
+    "question": "When should customer renewals be reviewed?",
+    "ground_truth": "Renewals should be reviewed before contract expiry.",
+    "source": "csv_document_08.csv"
+  },
+  {
+    "question": "What is the renewal review requirement?",
+    "ground_truth": "Renewals should be reviewed before the contract expires.",
+    "source": "csv_document_08.csv"
+  },
+  {
+    "question": "How quickly should security incidents be reported?",
+    "ground_truth": "Security incidents must be reported promptly.",
+    "source": "csv_document_09.csv"
+  },
+  {
+    "question": "What is the reporting requirement for security incidents?",
+    "ground_truth": "Security incidents must be reported promptly.",
+    "source": "csv_document_09.csv"
+  },
+  {
+    "question": "How should inventory movements be recorded?",
+    "ground_truth": "Inventory movements must be recorded accurately.",
+    "source": "csv_document_10.csv"
+  },
+  {
+    "question": "What is important when recording inventory movements?",
+    "ground_truth": "Inventory movements must be recorded accurately.",
+    "source": "csv_document_10.csv"
+  },
+  {
+    "question": "Which department handles attendance records?",
+    "ground_truth": "The Attendance records belong to the HR department.","source": "csv_document_01.csv"
+  },
+  {
+    "question": "Which department is responsible for payroll?",
+    "ground_truth": "Payroll belongs to the Finance department.",
+    "source": "csv_document_03.csv"
+  },
+  {
+    "question": "Which department handles customer complaints?",
+    "ground_truth": "Customer complaints belong to the Support department.",
+    "source": "csv_document_05.csv"
+  },
+  {
+    "question": "Which department manages sales opportunities?",
+    "ground_truth": "Sales opportunities belong to the Sales department.",
+    "source": "csv_document_07.csv"
+  },
+  {
+    "question": "Which department is responsible for inventory?",
+    "ground_truth": "Inventory belongs to the Operations department.",
+    "source": "csv_document_10.csv"
+  }
+]

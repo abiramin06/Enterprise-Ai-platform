@@ -1,0 +1,477 @@
+[
+    {
+        "question": "How should attendance exceptions be handled?",
+        "answer": "Attendance exceptions must be reviewed by managers [Source: csv_document_01.csv].",
+        "ground_truth": "Attendance exceptions must be reviewed by managers.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance ATTENDANCE-001, Attendance, HR, Active, Attendance exceptions must be reviewed by managers. ATTENDANCE-002, Attendance, HR, Under Review, Attendance exceptions must be reviewed by managers. ATTENDANCE-003, Attendance, HR, Approved, Attendance exceptions must be reviewed by managers. ATTENDANCE-004, Attendance, HR, Pending, Attendance exceptions must be reviewed by managers. ATTENDANCE-005, Attendance, HR, Completed, Attendance exceptions must be reviewed by managers.",
+            "Employee Attendance Policy Department: HR Purpose: This document explains the company's process for employee attendance. Policy and Procedure: Employees must record their working hours through the attendance portal. Managers review attendance exceptions weekly. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Repeated attendance violations must be reported to HR. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Remote Work Guidelines Department: HR Purpose: This document explains the company's process for remote working. Policy and Procedure: Remote employees must remain available during agreed working hours and follow company data security requirements. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Managers handle remote-work exceptions. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Product Return Procedure Department: Support Purpose: This document explains the company's process for product returns. Policy and Procedure: Return requests are checked against purchase details, product condition and applicable return terms. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Exceptions are referred to the operations team. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Refund Request Procedure Department: Support Purpose: This document explains the company's process for customer refunds. Policy and Procedure: Refund requests require transaction verification and review against the refund policy. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Exceptions require finance approval. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.8442807749031718,
+            "context_precision": 0.9999999999666667,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_01.csv"
+    },
+    {
+        "question": "Who is responsible for reviewing attendance exceptions?",
+        "answer": "Managers are responsible for reviewing attendance exceptions weekly. [Source: txt_document_01.txt]",
+        "ground_truth": "Managers must review attendance exceptions.",
+        "retrieved_contexts": [
+            "Employee Attendance Policy Department: HR Purpose: This document explains the company's process for employee attendance. Policy and Procedure: Employees must record their working hours through the attendance portal. Managers review attendance exceptions weekly. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Repeated attendance violations must be reported to HR. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "record_id, topic, department, status, guidance ATTENDANCE-001, Attendance, HR, Active, Attendance exceptions must be reviewed by managers. ATTENDANCE-002, Attendance, HR, Under Review, Attendance exceptions must be reviewed by managers. ATTENDANCE-003, Attendance, HR, Approved, Attendance exceptions must be reviewed by managers. ATTENDANCE-004, Attendance, HR, Pending, Attendance exceptions must be reviewed by managers. ATTENDANCE-005, Attendance, HR, Completed, Attendance exceptions must be reviewed by managers.",
+            "Refund Request Procedure Department: Support Purpose: This document explains the company's process for customer refunds. Policy and Procedure: Refund requests require transaction verification and review against the refund policy. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Exceptions require finance approval. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Support Ticket Priority Guide Department: Support Purpose: This document explains the company's process for ticket prioritization. Policy and Procedure: Critical service outages receive urgent attention. Routine questions follow the standard support queue. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: The support lead reviews priority disputes. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Knowledge Base Maintenance Department: Support Purpose: This document explains the company's process for support documentation. Policy and Procedure: Knowledge articles must have an owner, review date and clear troubleshooting steps. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Outdated articles are flagged for revision. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.8725706429105666,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_01.csv"
+    },
+    {
+        "question": "What is the approval requirement for employee leave requests?",
+        "answer": "Leave requests require manager approval. [Source: csv_document_02.csv]",
+        "ground_truth": "Leave requests require manager approval.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance LEAVE-001, Leave, HR, Active, Leave requests require manager approval. LEAVE-002, Leave, HR, Under Review, Leave requests require manager approval. LEAVE-003, Leave, HR, Approved, Leave requests require manager approval. LEAVE-004, Leave, HR, Pending, Leave requests require manager approval. LEAVE-005, Leave, HR, Completed, Leave requests require manager approval.",
+            "Leave Management Policy Department: HR Purpose: This document explains the company's process for employee leave. Policy and Procedure: Employees should submit planned leave requests at least three working days in advance. Emergency leave must be reported to the manager. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: HR maintains the approved leave balance. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Refund Request Procedure Department: Support Purpose: This document explains the company's process for customer refunds. Policy and Procedure: Refund requests require transaction verification and review against the refund policy. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Exceptions require finance approval. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Budget Approval Policy Department: Finance Purpose: This document explains the company's process for department budgets. Policy and Procedure: Departments submit spending requests with cost estimates and business justification. Responsibilities: The Finance department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Requests above delegated limits require senior approval. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Discount Approval Policy Department: Sales Purpose: This document explains the company's process for customer discounts. Policy and Procedure: Discount requests must include deal value, commercial justification and expected margin impact. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Discounts beyond delegated limits require approval. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.8136476014607655,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_02.csv"
+    },
+    {
+        "question": "Who approves leave requests?",
+        "answer": "Leave requests require manager approval. [Source: csv_document_02.csv]",
+        "ground_truth": "Managers approve leave requests.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance LEAVE-001, Leave, HR, Active, Leave requests require manager approval. LEAVE-002, Leave, HR, Under Review, Leave requests require manager approval. LEAVE-003, Leave, HR, Approved, Leave requests require manager approval. LEAVE-004, Leave, HR, Pending, Leave requests require manager approval. LEAVE-005, Leave, HR, Completed, Leave requests require manager approval.",
+            "Leave Management Policy Department: HR Purpose: This document explains the company's process for employee leave. Policy and Procedure: Employees should submit planned leave requests at least three working days in advance. Emergency leave must be reported to the manager. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: HR maintains the approved leave balance. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Refund Request Procedure Department: Support Purpose: This document explains the company's process for customer refunds. Policy and Procedure: Refund requests require transaction verification and review against the refund policy. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Exceptions require finance approval. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Purchase Request Procedure Department: Operations Purpose: This document explains the company's process for purchasing. Policy and Procedure: Purchase requests include item descriptions, quantities, estimated costs and business justification. Responsibilities: The Operations department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Procurement verifies approvals before ordering. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Employee Exit Procedure Department: HR Purpose: This document explains the company's process for employee separation. Policy and Procedure: Employees must complete knowledge transfer, return company property and obtain clearance before their final working day. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: HR coordinates the exit checklist. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.7506479591006091,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_02.csv"
+    },
+    {
+        "question": "What must be verified before making payroll changes?",
+        "answer": "Payroll changes require verified employee records [Source: csv_document_03.csv].",
+        "ground_truth": "Payroll changes require verified employee records.",
+        "retrieved_contexts": [
+            "Payroll Processing Guidelines Department: Finance Purpose: This document explains the company's process for monthly payroll. Policy and Procedure: Payroll uses approved attendance, salary and deduction records. Changes must be verified before processing. Responsibilities: The Finance department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Payroll discrepancies are escalated to finance. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "record_id, topic, department, status, guidance PAYROLL-001, Payroll, Finance, Active, Payroll changes require verified employee records. PAYROLL-002, Payroll, Finance, Under Review, Payroll changes require verified employee records. PAYROLL-003, Payroll, Finance, Approved, Payroll changes require verified employee records. PAYROLL-004, Payroll, Finance, Pending, Payroll changes require verified employee records. PAYROLL-005, Payroll, Finance, Completed, Payroll changes require verified employee records.",
+            "Customer Data Correction Department: Support Purpose: This document explains the company's process for customer record updates. Policy and Procedure: Customer record corrections require identity verification and a documented reason. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Sensitive changes require authorized review. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Employee Onboarding Guide Department: HR Purpose: This document explains the company's process for new employee onboarding. Policy and Procedure: New employees complete identity verification, policy acknowledgement and department orientation during onboarding. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: The HR team tracks incomplete onboarding tasks. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "record_id, topic, department, status, guidance INVENTORY-001, Inventory, Operations, Active, Inventory movements must be recorded accurately. INVENTORY-002, Inventory, Operations, Under Review, Inventory movements must be recorded accurately. INVENTORY-003, Inventory, Operations, Approved, Inventory movements must be recorded accurately. INVENTORY-004, Inventory, Operations, Pending, Inventory movements must be recorded accurately. INVENTORY-005, Inventory, Operations, Completed, Inventory movements must be recorded accurately."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.8366765531176797,
+            "context_precision": 0.999999999975,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_03.csv"
+    },
+    {
+        "question": "What records are needed for payroll changes?",
+        "answer": "Payroll changes require verified employee records. [Source: csv_document_03.csv]",
+        "ground_truth": "Verified employee records are required for payroll changes.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance PAYROLL-001, Payroll, Finance, Active, Payroll changes require verified employee records. PAYROLL-002, Payroll, Finance, Under Review, Payroll changes require verified employee records. PAYROLL-003, Payroll, Finance, Approved, Payroll changes require verified employee records. PAYROLL-004, Payroll, Finance, Pending, Payroll changes require verified employee records. PAYROLL-005, Payroll, Finance, Completed, Payroll changes require verified employee records.",
+            "Payroll Processing Guidelines Department: Finance Purpose: This document explains the company's process for monthly payroll. Policy and Procedure: Payroll uses approved attendance, salary and deduction records. Changes must be verified before processing. Responsibilities: The Finance department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Payroll discrepancies are escalated to finance. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Financial Record Retention Department: Finance Purpose: This document explains the company's process for financial records. Policy and Procedure: Financial records must be stored in approved locations with restricted access and traceable updates. Responsibilities: The Finance department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Finance manages retention and audit requests. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Customer Data Correction Department: Support Purpose: This document explains the company's process for customer record updates. Policy and Procedure: Customer record corrections require identity verification and a documented reason. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Sensitive changes require authorized review. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Employee Grievance Process Department: HR Purpose: This document explains the company's process for employee concerns. Policy and Procedure: Employees may submit workplace concerns confidentially through the HR grievance process. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: HR records and reviews each reported concern. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.8198868735884645,
+            "context_precision": 0.9166666666361111,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_03.csv"
+    },
+    {
+        "question": "What documentation should invoices match?",
+        "answer": "Invoices must match purchase documentation. [Source: csv_document_04.csv]",
+        "ground_truth": "Invoices must match purchase documentation.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance INVOICES-001, Invoices, Finance, Active, Invoices must match purchase documentation. INVOICES-002, Invoices, Finance, Under Review, Invoices must match purchase documentation. INVOICES-003, Invoices, Finance, Approved, Invoices must match purchase documentation. INVOICES-004, Invoices, Finance, Pending, Invoices must match purchase documentation. INVOICES-005, Invoices, Finance, Completed, Invoices must match purchase documentation.",
+            "Invoice Processing Procedure Department: Finance Purpose: This document explains the company's process for supplier invoices. Policy and Procedure: Invoices are checked against purchase orders, supplier details and delivery records before payment. Responsibilities: The Finance department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Mismatches are returned for clarification. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "record_id, topic, department, status, guidance RENEWALS-001, Renewals, Sales, Active, Renewals should be reviewed before contract expiry. RENEWALS-002, Renewals, Sales, Under Review, Renewals should be reviewed before contract expiry. RENEWALS-003, Renewals, Sales, Approved, Renewals should be reviewed before contract expiry. RENEWALS-004, Renewals, Sales, Pending, Renewals should be reviewed before contract expiry. RENEWALS-005, Renewals, Sales, Completed, Renewals should be reviewed before contract expiry.",
+            "Knowledge Base Maintenance Department: Support Purpose: This document explains the company's process for support documentation. Policy and Procedure: Knowledge articles must have an owner, review date and clear troubleshooting steps. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Outdated articles are flagged for revision. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Refund Request Procedure Department: Support Purpose: This document explains the company's process for customer refunds. Policy and Procedure: Refund requests require transaction verification and review against the refund policy. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Exceptions require finance approval. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.8568930699079296,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_04.csv"
+    },
+    {
+        "question": "What is the key requirement when processing invoices?",
+        "answer": "Invoices must match purchase documentation. [Source: csv_document_04.csv]",
+        "ground_truth": "Invoices must match purchase documentation.",
+        "retrieved_contexts": [
+            "Invoice Processing Procedure Department: Finance Purpose: This document explains the company's process for supplier invoices. Policy and Procedure: Invoices are checked against purchase orders, supplier details and delivery records before payment. Responsibilities: The Finance department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Mismatches are returned for clarification. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "record_id, topic, department, status, guidance INVOICES-001, Invoices, Finance, Active, Invoices must match purchase documentation. INVOICES-002, Invoices, Finance, Under Review, Invoices must match purchase documentation. INVOICES-003, Invoices, Finance, Approved, Invoices must match purchase documentation. INVOICES-004, Invoices, Finance, Pending, Invoices must match purchase documentation. INVOICES-005, Invoices, Finance, Completed, Invoices must match purchase documentation.",
+            "Payroll Processing Guidelines Department: Finance Purpose: This document explains the company's process for monthly payroll. Policy and Procedure: Payroll uses approved attendance, salary and deduction records. Changes must be verified before processing. Responsibilities: The Finance department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Payroll discrepancies are escalated to finance. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Purchase Request Procedure Department: Operations Purpose: This document explains the company's process for purchasing. Policy and Procedure: Purchase requests include item descriptions, quantities, estimated costs and business justification. Responsibilities: The Operations department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Procurement verifies approvals before ordering. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Inventory Control Guidelines Department: Operations Purpose: This document explains the company's process for inventory management. Policy and Procedure: Inventory movements must be recorded with item identifiers, quantities and transaction dates. Responsibilities: The Operations department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Discrepancies are investigated by operations. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.766963534983014,
+            "context_precision": 0.9166666666361111,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_04.csv"
+    },
+    {
+        "question": "What must every customer complaint have?",
+        "answer": "Every customer complaint must have an assigned owner. [Source: csv_document_05.csv]",
+        "ground_truth": "Customer complaints must have an assigned owner.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance COMPLAINTS-001, Complaints, Support, Active, Customer complaints must have an assigned owner. COMPLAINTS-002, Complaints, Support, Under Review, Customer complaints must have an assigned owner. COMPLAINTS-003, Complaints, Support, Approved, Customer complaints must have an assigned owner. COMPLAINTS-004, Complaints, Support, Pending, Customer complaints must have an assigned owner. COMPLAINTS-005, Complaints, Support, Completed, Customer complaints must have an assigned owner.",
+            "Customer Complaint Handling Department: Support Purpose: This document explains the company's process for customer complaints. Policy and Procedure: Support agents record the complaint, verify customer details and assign the correct issue category. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Unresolved complaints are escalated to the support lead. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Discount Approval Policy Department: Sales Purpose: This document explains the company's process for customer discounts. Policy and Procedure: Discount requests must include deal value, commercial justification and expected margin impact. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Discounts beyond delegated limits require approval. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Customer Data Correction Department: Support Purpose: This document explains the company's process for customer record updates. Policy and Procedure: Customer record corrections require identity verification and a documented reason. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Sensitive changes require authorized review. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Customer Feedback Process Department: Support Purpose: This document explains the company's process for customer feedback. Policy and Procedure: Feedback is categorized by product, service quality and recurring concerns. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Product and support leads review recurring trends. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.9999999999999994,
+            "context_precision": 0.9999999999,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_05.csv"
+    },
+    {
+        "question": "Who should own a customer complaint?",
+        "answer": "Customer complaints must have an assigned owner [Source: csv_document_05.csv].",
+        "ground_truth": "Every customer complaint must have an assigned owner.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance COMPLAINTS-001, Complaints, Support, Active, Customer complaints must have an assigned owner. COMPLAINTS-002, Complaints, Support, Under Review, Customer complaints must have an assigned owner. COMPLAINTS-003, Complaints, Support, Approved, Customer complaints must have an assigned owner. COMPLAINTS-004, Complaints, Support, Pending, Customer complaints must have an assigned owner. COMPLAINTS-005, Complaints, Support, Completed, Customer complaints must have an assigned owner.",
+            "Customer Complaint Handling Department: Support Purpose: This document explains the company's process for customer complaints. Policy and Procedure: Support agents record the complaint, verify customer details and assign the correct issue category. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Unresolved complaints are escalated to the support lead. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Customer Escalation Policy Department: Support Purpose: This document explains the company's process for customer escalation. Policy and Procedure: Agents escalate unresolved issues with a summary of actions already attempted. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: The escalation owner updates the customer on progress. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Customer Data Correction Department: Support Purpose: This document explains the company's process for customer record updates. Policy and Procedure: Customer record corrections require identity verification and a documented reason. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Sensitive changes require authorized review. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Customer Feedback Process Department: Support Purpose: This document explains the company's process for customer feedback. Policy and Procedure: Feedback is categorized by product, service quality and recurring concerns. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Product and support leads review recurring trends. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.7792868609219686,
+            "context_precision": 0.94999999997625,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_05.csv"
+    },
+    {
+        "question": "What determines the response workflow for support tickets?",
+        "answer": "Ticket priority determines the response workflow. [Source: csv_document_06.csv]",
+        "ground_truth": "Ticket priority determines the response workflow.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance TICKETS-001, Tickets, Support, Active, Ticket priority determines the response workflow. TICKETS-002, Tickets, Support, Under Review, Ticket priority determines the response workflow. TICKETS-003, Tickets, Support, Approved, Ticket priority determines the response workflow. TICKETS-004, Tickets, Support, Pending, Ticket priority determines the response workflow. TICKETS-005, Tickets, Support, Completed, Ticket priority determines the response workflow.",
+            "Service Level Agreement Department: Support Purpose: This document explains the company's process for support response times. Policy and Procedure: Support teams monitor response and resolution targets based on ticket priority and service commitments. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Missed targets are reviewed by the service manager. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Support Ticket Priority Guide Department: Support Purpose: This document explains the company's process for ticket prioritization. Policy and Procedure: Critical service outages receive urgent attention. Routine questions follow the standard support queue. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: The support lead reviews priority disputes. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Customer Complaint Handling Department: Support Purpose: This document explains the company's process for customer complaints. Policy and Procedure: Support agents record the complaint, verify customer details and assign the correct issue category. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Unresolved complaints are escalated to the support lead. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Customer Feedback Process Department: Support Purpose: This document explains the company's process for customer feedback. Policy and Procedure: Feedback is categorized by product, service quality and recurring concerns. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Product and support leads review recurring trends. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.5259611418008313,
+            "context_precision": 0.9999999999666667,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_06.csv"
+    },
+    {
+        "question": "Why is ticket priority important?",
+        "answer": "Ticket priority is important because it determines the response workflow for support tickets. This prioritization ensures that critical service outages receive urgent attention, while routine questions follow the standard support queue, thereby optimizing the efficiency of the support process [Source: pdf_document_02.pdf, Page 1].",
+        "ground_truth": "Ticket priority determines the response workflow.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance TICKETS-001, Tickets, Support, Active, Ticket priority determines the response workflow. TICKETS-002, Tickets, Support, Under Review, Ticket priority determines the response workflow. TICKETS-003, Tickets, Support, Approved, Ticket priority determines the response workflow. TICKETS-004, Tickets, Support, Pending, Ticket priority determines the response workflow. TICKETS-005, Tickets, Support, Completed, Ticket priority determines the response workflow.",
+            "Support Ticket Priority Guide Department: Support Purpose: This document explains the company's process for ticket prioritization. Policy and Procedure: Critical service outages receive urgent attention. Routine questions follow the standard support queue. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: The support lead reviews priority disputes. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Service Level Agreement Department: Support Purpose: This document explains the company's process for support response times. Policy and Procedure: Support teams monitor response and resolution targets based on ticket priority and service commitments. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Missed targets are reviewed by the service manager. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Customer Feedback Process Department: Support Purpose: This document explains the company's process for customer feedback. Policy and Procedure: Feedback is categorized by product, service quality and recurring concerns. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Product and support leads review recurring trends. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Employee Onboarding Guide Department: HR Purpose: This document explains the company's process for new employee onboarding. Policy and Procedure: New employees complete identity verification, policy acknowledgement and department orientation during onboarding. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: The HR team tracks incomplete onboarding tasks. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 0.75,
+            "answer_relevancy": 0.8694097021295795,
+            "context_precision": 0.9999999999666667,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_06.csv"
+    },
+    {
+        "question": "What should happen after a sales opportunity is identified?",
+        "answer": "Sales opportunities require a next action after they are identified [Source: csv_document_07.csv].",
+        "ground_truth": "Sales opportunities require a next action.",
+        "retrieved_contexts": [
+            "Sales Pipeline Review Department: Sales Purpose: This document explains the company's process for sales opportunities. Policy and Procedure: Opportunities are tracked by stage, expected value, probability and planned closing date. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Managers investigate stalled opportunities. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "record_id, topic, department, status, guidance SALES-001, Sales, Sales, Active, Sales opportunities require a next action. SALES-002, Sales, Sales, Under Review, Sales opportunities require a next action. SALES-003, Sales, Sales, Approved, Sales opportunities require a next action. SALES-004, Sales, Sales, Pending, Sales opportunities require a next action. SALES-005, Sales, Sales, Completed, Sales opportunities require a next action.",
+            "Sales Forecast Guidelines Department: Sales Purpose: This document explains the company's process for revenue forecasting. Policy and Procedure: Forecasts use documented opportunity stages and realistic expected closing dates. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Managers compare forecasts with actual results. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Account Management Procedure Department: Sales Purpose: This document explains the company's process for customer accounts. Policy and Procedure: Account managers maintain current contacts, business needs, commitments and review notes. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Major account risks are escalated to sales leadership. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Customer Renewal Process Department: Sales Purpose: This document explains the company's process for contract renewals. Policy and Procedure: Renewal teams review contract dates, customer usage and outstanding service issues before contacting customers. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: At-risk renewals are escalated to account managers. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 0.0,
+            "answer_relevancy": 0.833485415212225,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_07.csv"
+    },
+    {
+        "question": "What is required for every sales opportunity?",
+        "answer": "Sales opportunities require a next action [Source: csv_document_07.csv].",
+        "ground_truth": "A next action is required for each sales opportunity.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance SALES-001, Sales, Sales, Active, Sales opportunities require a next action. SALES-002, Sales, Sales, Under Review, Sales opportunities require a next action. SALES-003, Sales, Sales, Approved, Sales opportunities require a next action. SALES-004, Sales, Sales, Pending, Sales opportunities require a next action. SALES-005, Sales, Sales, Completed, Sales opportunities require a next action.",
+            "Sales Pipeline Review Department: Sales Purpose: This document explains the company's process for sales opportunities. Policy and Procedure: Opportunities are tracked by stage, expected value, probability and planned closing date. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Managers investigate stalled opportunities. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Sales Forecast Guidelines Department: Sales Purpose: This document explains the company's process for revenue forecasting. Policy and Procedure: Forecasts use documented opportunity stages and realistic expected closing dates. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Managers compare forecasts with actual results. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Discount Approval Policy Department: Sales Purpose: This document explains the company's process for customer discounts. Policy and Procedure: Discount requests must include deal value, commercial justification and expected margin impact. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Discounts beyond delegated limits require approval. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Account Management Procedure Department: Sales Purpose: This document explains the company's process for customer accounts. Policy and Procedure: Account managers maintain current contacts, business needs, commitments and review notes. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Major account risks are escalated to sales leadership. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.8833969235475432,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_07.csv"
+    },
+    {
+        "question": "When should customer renewals be reviewed?",
+        "answer": "Customer renewals should be reviewed before contract expiry [Source: csv_document_08.csv].",
+        "ground_truth": "Renewals should be reviewed before contract expiry.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance RENEWALS-001, Renewals, Sales, Active, Renewals should be reviewed before contract expiry. RENEWALS-002, Renewals, Sales, Under Review, Renewals should be reviewed before contract expiry. RENEWALS-003, Renewals, Sales, Approved, Renewals should be reviewed before contract expiry. RENEWALS-004, Renewals, Sales, Pending, Renewals should be reviewed before contract expiry. RENEWALS-005, Renewals, Sales, Completed, Renewals should be reviewed before contract expiry.",
+            "Customer Renewal Process Department: Sales Purpose: This document explains the company's process for contract renewals. Policy and Procedure: Renewal teams review contract dates, customer usage and outstanding service issues before contacting customers. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: At-risk renewals are escalated to account managers. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Refund Request Procedure Department: Support Purpose: This document explains the company's process for customer refunds. Policy and Procedure: Refund requests require transaction verification and review against the refund policy. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Exceptions require finance approval. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Customer Data Correction Department: Support Purpose: This document explains the company's process for customer record updates. Policy and Procedure: Customer record corrections require identity verification and a documented reason. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Sensitive changes require authorized review. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Customer Feedback Process Department: Support Purpose: This document explains the company's process for customer feedback. Policy and Procedure: Feedback is categorized by product, service quality and recurring concerns. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Product and support leads review recurring trends. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 0.5,
+            "answer_relevancy": 0.9999999999999997,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_08.csv"
+    },
+    {
+        "question": "What is the renewal review requirement?",
+        "answer": "Renewals should be reviewed before contract expiry [Source: csv_document_08.csv].",
+        "ground_truth": "Renewals should be reviewed before the contract expires.",
+        "retrieved_contexts": [
+            "Customer Renewal Process Department: Sales Purpose: This document explains the company's process for contract renewals. Policy and Procedure: Renewal teams review contract dates, customer usage and outstanding service issues before contacting customers. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: At-risk renewals are escalated to account managers. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "record_id, topic, department, status, guidance RENEWALS-001, Renewals, Sales, Active, Renewals should be reviewed before contract expiry. RENEWALS-002, Renewals, Sales, Under Review, Renewals should be reviewed before contract expiry. RENEWALS-003, Renewals, Sales, Approved, Renewals should be reviewed before contract expiry. RENEWALS-004, Renewals, Sales, Pending, Renewals should be reviewed before contract expiry. RENEWALS-005, Renewals, Sales, Completed, Renewals should be reviewed before contract expiry.",
+            "Vendor Management Policy Department: Operations Purpose: This document explains the company's process for supplier management. Policy and Procedure: Vendors are evaluated on service quality, reliability, security and contractual compliance. Responsibilities: The Operations department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Renewal decisions are documented by procurement. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Refund Request Procedure Department: Support Purpose: This document explains the company's process for customer refunds. Policy and Procedure: Refund requests require transaction verification and review against the refund policy. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Exceptions require finance approval. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Performance Review Process Department: HR Purpose: This document explains the company's process for employee performance. Policy and Procedure: Managers evaluate employees using agreed goals, delivery quality, collaboration and professional development. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Employees may request a review discussion with HR. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.7564232059702684,
+            "context_precision": 0.9999999999666667,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_08.csv"
+    },
+    {
+        "question": "How quickly should security incidents be reported?",
+        "answer": "Security incidents must be reported promptly. [Source: csv_document_09.csv]",
+        "ground_truth": "Security incidents must be reported promptly.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance SECURITY-001, Security, IT, Active, Security incidents must be reported promptly. SECURITY-002, Security, IT, Under Review, Security incidents must be reported promptly. SECURITY-003, Security, IT, Approved, Security incidents must be reported promptly. SECURITY-004, Security, IT, Pending, Security incidents must be reported promptly. SECURITY-005, Security, IT, Completed, Security incidents must be reported promptly.",
+            "Incident Response Procedure Department: IT Purpose: This document explains the company's process for security incidents. Policy and Procedure: Security incidents must be recorded with affected systems, observed symptoms and containment actions. Responsibilities: The IT department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: The security team coordinates incident response. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Password Security Guidelines Department: IT Purpose: This document explains the company's process for password security. Policy and Procedure: Employees must use strong unique passwords and must never share authentication credentials. Responsibilities: The IT department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Suspected credential exposure must be reported immediately. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Workplace Conduct Policy Department: HR Purpose: This document explains the company's process for professional workplace behaviour. Policy and Procedure: Employees must communicate respectfully and protect confidential company information. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Misconduct concerns should be reported to HR. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Employee Grievance Process Department: HR Purpose: This document explains the company's process for employee concerns. Policy and Procedure: Employees may submit workplace concerns confidentially through the HR grievance process. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: HR records and reviews each reported concern. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.6778097405793252,
+            "context_precision": 0.9999999999666667,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_09.csv"
+    },
+    {
+        "question": "What is the reporting requirement for security incidents?",
+        "answer": "Security incidents must be reported promptly. [Source: csv_document_09.csv]",
+        "ground_truth": "Security incidents must be reported promptly.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance SECURITY-001, Security, IT, Active, Security incidents must be reported promptly. SECURITY-002, Security, IT, Under Review, Security incidents must be reported promptly. SECURITY-003, Security, IT, Approved, Security incidents must be reported promptly. SECURITY-004, Security, IT, Pending, Security incidents must be reported promptly. SECURITY-005, Security, IT, Completed, Security incidents must be reported promptly.",
+            "Incident Response Procedure Department: IT Purpose: This document explains the company's process for security incidents. Policy and Procedure: Security incidents must be recorded with affected systems, observed symptoms and containment actions. Responsibilities: The IT department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: The security team coordinates incident response. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Password Security Guidelines Department: IT Purpose: This document explains the company's process for password security. Policy and Procedure: Employees must use strong unique passwords and must never share authentication credentials. Responsibilities: The IT department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Suspected credential exposure must be reported immediately. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Remote Work Guidelines Department: HR Purpose: This document explains the company's process for remote working. Policy and Procedure: Remote employees must remain available during agreed working hours and follow company data security requirements. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Managers handle remote-work exceptions. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Workplace Conduct Policy Department: HR Purpose: This document explains the company's process for professional workplace behaviour. Policy and Procedure: Employees must communicate respectfully and protect confidential company information. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Misconduct concerns should be reported to HR. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.6917469502111212,
+            "context_precision": 0.9999999999666667,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_09.csv"
+    },
+    {
+        "question": "How should inventory movements be recorded?",
+        "answer": "Inventory movements must be recorded with item identifiers, quantities and transaction dates [Source: docx_document_08.docx].",
+        "ground_truth": "Inventory movements must be recorded accurately.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance INVENTORY-001, Inventory, Operations, Active, Inventory movements must be recorded accurately. INVENTORY-002, Inventory, Operations, Under Review, Inventory movements must be recorded accurately. INVENTORY-003, Inventory, Operations, Approved, Inventory movements must be recorded accurately. INVENTORY-004, Inventory, Operations, Pending, Inventory movements must be recorded accurately. INVENTORY-005, Inventory, Operations, Completed, Inventory movements must be recorded accurately.",
+            "Inventory Control Guidelines Department: Operations Purpose: This document explains the company's process for inventory management. Policy and Procedure: Inventory movements must be recorded with item identifiers, quantities and transaction dates. Responsibilities: The Operations department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Discrepancies are investigated by operations. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "record_id, topic, department, status, guidance RENEWALS-001, Renewals, Sales, Active, Renewals should be reviewed before contract expiry. RENEWALS-002, Renewals, Sales, Under Review, Renewals should be reviewed before contract expiry. RENEWALS-003, Renewals, Sales, Approved, Renewals should be reviewed before contract expiry. RENEWALS-004, Renewals, Sales, Pending, Renewals should be reviewed before contract expiry. RENEWALS-005, Renewals, Sales, Completed, Renewals should be reviewed before contract expiry.",
+            "record_id, topic, department, status, guidance SECURITY-001, Security, IT, Active, Security incidents must be reported promptly. SECURITY-002, Security, IT, Under Review, Security incidents must be reported promptly. SECURITY-003, Security, IT, Approved, Security incidents must be reported promptly. SECURITY-004, Security, IT, Pending, Security incidents must be reported promptly. SECURITY-005, Security, IT, Completed, Security incidents must be reported promptly.",
+            "Training and Development Policy Department: HR Purpose: This document explains the company's process for employee learning. Policy and Procedure: Employees can request role-related training through their department manager. Training outcomes should be documented. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: HR reviews training participation quarterly. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.9463177116553294,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_10.csv"
+    },
+    {
+        "question": "What is important when recording inventory movements?",
+        "answer": "It is important that inventory movements are recorded accurately, including item identifiers, quantities, and transaction dates [Source: docx_document_08.docx].",
+        "ground_truth": "Inventory movements must be recorded accurately.",
+        "retrieved_contexts": [
+            "record_id, topic, department, status, guidance INVENTORY-001, Inventory, Operations, Active, Inventory movements must be recorded accurately. INVENTORY-002, Inventory, Operations, Under Review, Inventory movements must be recorded accurately. INVENTORY-003, Inventory, Operations, Approved, Inventory movements must be recorded accurately. INVENTORY-004, Inventory, Operations, Pending, Inventory movements must be recorded accurately. INVENTORY-005, Inventory, Operations, Completed, Inventory movements must be recorded accurately.",
+            "Inventory Control Guidelines Department: Operations Purpose: This document explains the company's process for inventory management. Policy and Procedure: Inventory movements must be recorded with item identifiers, quantities and transaction dates. Responsibilities: The Operations department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Discrepancies are investigated by operations. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Purchase Request Procedure Department: Operations Purpose: This document explains the company's process for purchasing. Policy and Procedure: Purchase requests include item descriptions, quantities, estimated costs and business justification. Responsibilities: The Operations department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Procurement verifies approvals before ordering. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Vendor Management Policy Department: Operations Purpose: This document explains the company's process for supplier management. Policy and Procedure: Vendors are evaluated on service quality, reliability, security and contractual compliance. Responsibilities: The Operations department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Renewal decisions are documented by procurement. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Document Retention Policy Department: Operations Purpose: This document explains the company's process for document management. Policy and Procedure: Business documents must have clear ownership, controlled access and appropriate retention periods. Responsibilities: The Operations department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Document owners review outdated records. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.9218525366077784,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_10.csv"
+    },
+    {
+        "question": "Which department handles attendance records?",
+        "answer": "The HR department handles attendance records [Source: txt_document_01.txt].",
+        "ground_truth": "The Attendance records belong to the HR department.",
+        "retrieved_contexts": [
+            "Employee Attendance Policy Department: HR Purpose: This document explains the company's process for employee attendance. Policy and Procedure: Employees must record their working hours through the attendance portal. Managers review attendance exceptions weekly. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Repeated attendance violations must be reported to HR. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "record_id, topic, department, status, guidance ATTENDANCE-001, Attendance, HR, Active, Attendance exceptions must be reviewed by managers. ATTENDANCE-002, Attendance, HR, Under Review, Attendance exceptions must be reviewed by managers. ATTENDANCE-003, Attendance, HR, Approved, Attendance exceptions must be reviewed by managers. ATTENDANCE-004, Attendance, HR, Pending, Attendance exceptions must be reviewed by managers. ATTENDANCE-005, Attendance, HR, Completed, Attendance exceptions must be reviewed by managers.",
+            "Document Retention Policy Department: Operations Purpose: This document explains the company's process for document management. Policy and Procedure: Business documents must have clear ownership, controlled access and appropriate retention periods. Responsibilities: The Operations department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Document owners review outdated records. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Knowledge Base Maintenance Department: Support Purpose: This document explains the company's process for support documentation. Policy and Procedure: Knowledge articles must have an owner, review date and clear troubleshooting steps. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Outdated articles are flagged for revision. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Recruitment Procedure Department: HR Purpose: This document explains the company's process for candidate recruitment. Policy and Procedure: Hiring teams document role requirements, interview feedback and selection decisions consistently. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Final offers require authorized approval. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.5001728750416173,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_01.csv"
+    },
+    {
+        "question": "Which department is responsible for payroll?",
+        "answer": "The Finance department is responsible for payroll processing. [Source: txt_document_11.txt]",
+        "ground_truth": "Payroll belongs to the Finance department.",
+        "retrieved_contexts": [
+            "Payroll Processing Guidelines Department: Finance Purpose: This document explains the company's process for monthly payroll. Policy and Procedure: Payroll uses approved attendance, salary and deduction records. Changes must be verified before processing. Responsibilities: The Finance department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Payroll discrepancies are escalated to finance. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Expense Reimbursement Policy Department: Finance Purpose: This document explains the company's process for employee expenses. Policy and Procedure: Employees submit itemized receipts and business reasons for eligible expenses. Responsibilities: The Finance department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Managers approve claims before finance processing. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Workplace Conduct Policy Department: HR Purpose: This document explains the company's process for professional workplace behaviour. Policy and Procedure: Employees must communicate respectfully and protect confidential company information. Responsibilities: The HR department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Misconduct concerns should be reported to HR. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Budget Approval Policy Department: Finance Purpose: This document explains the company's process for department budgets. Policy and Procedure: Departments submit spending requests with cost estimates and business justification. Responsibilities: The Finance department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Requests above delegated limits require senior approval. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Invoice Processing Procedure Department: Finance Purpose: This document explains the company's process for supplier invoices. Policy and Procedure: Invoices are checked against purchase orders, supplier details and delivery records before payment. Responsibilities: The Finance department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Mismatches are returned for clarification. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.6310747655413279,
+            "context_precision": 0.8874999999778125,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_03.csv"
+    },
+    {
+        "question": "Which department handles customer complaints?",
+        "answer": "The Support department handles customer complaints [Source: pdf_document_01.pdf, Page 1].",
+        "ground_truth": "Customer complaints belong to the Support department.",
+        "retrieved_contexts": [
+            "Customer Complaint Handling Department: Support Purpose: This document explains the company's process for customer complaints. Policy and Procedure: Support agents record the complaint, verify customer details and assign the correct issue category. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Unresolved complaints are escalated to the support lead. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "record_id, topic, department, status, guidance COMPLAINTS-001, Complaints, Support, Active, Customer complaints must have an assigned owner. COMPLAINTS-002, Complaints, Support, Under Review, Customer complaints must have an assigned owner. COMPLAINTS-003, Complaints, Support, Approved, Customer complaints must have an assigned owner. COMPLAINTS-004, Complaints, Support, Pending, Customer complaints must have an assigned owner. COMPLAINTS-005, Complaints, Support, Completed, Customer complaints must have an assigned owner.",
+            "Customer Feedback Process Department: Support Purpose: This document explains the company's process for customer feedback. Policy and Procedure: Feedback is categorized by product, service quality and recurring concerns. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Product and support leads review recurring trends. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Customer Data Correction Department: Support Purpose: This document explains the company's process for customer record updates. Policy and Procedure: Customer record corrections require identity verification and a documented reason. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Sensitive changes require authorized review. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Customer Escalation Policy Department: Support Purpose: This document explains the company's process for customer escalation. Policy and Procedure: Agents escalate unresolved issues with a summary of actions already attempted. Responsibilities: The Support department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: The escalation owner updates the customer on progress. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.5804617707853582,
+            "context_precision": 0.99999999998,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_05.csv"
+    },
+    {
+        "question": "Which department manages sales opportunities?",
+        "answer": "The Sales department manages sales opportunities [Source: pdf_document_11.pdf, Page 1].",
+        "ground_truth": "Sales opportunities belong to the Sales department.",
+        "retrieved_contexts": [
+            "Sales Pipeline Review Department: Sales Purpose: This document explains the company's process for sales opportunities. Policy and Procedure: Opportunities are tracked by stage, expected value, probability and planned closing date. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Managers investigate stalled opportunities. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "record_id, topic, department, status, guidance SALES-001, Sales, Sales, Active, Sales opportunities require a next action. SALES-002, Sales, Sales, Under Review, Sales opportunities require a next action. SALES-003, Sales, Sales, Approved, Sales opportunities require a next action. SALES-004, Sales, Sales, Pending, Sales opportunities require a next action. SALES-005, Sales, Sales, Completed, Sales opportunities require a next action.",
+            "Sales Forecast Guidelines Department: Sales Purpose: This document explains the company's process for revenue forecasting. Policy and Procedure: Forecasts use documented opportunity stages and realistic expected closing dates. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Managers compare forecasts with actual results. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Sales Lead Management Department: Sales Purpose: This document explains the company's process for sales leads. Policy and Procedure: Sales representatives record lead source, customer needs, contact history and next action. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Inactive leads are reviewed during pipeline meetings. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Account Management Procedure Department: Sales Purpose: This document explains the company's process for customer accounts. Policy and Procedure: Account managers maintain current contacts, business needs, commitments and review notes. Responsibilities: The Sales department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Major account risks are escalated to sales leadership. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.8445203705010312,
+            "context_precision": 0.99999999998,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_07.csv"
+    },
+    {
+        "question": "Which department is responsible for inventory?",
+        "answer": "The Operations department is responsible for inventory management [Source: docx_document_08.docx].",
+        "ground_truth": "Inventory belongs to the Operations department.",
+        "retrieved_contexts": [
+            "Inventory Control Guidelines Department: Operations Purpose: This document explains the company's process for inventory management. Policy and Procedure: Inventory movements must be recorded with item identifiers, quantities and transaction dates. Responsibilities: The Operations department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Discrepancies are investigated by operations. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Purchase Request Procedure Department: Operations Purpose: This document explains the company's process for purchasing. Policy and Procedure: Purchase requests include item descriptions, quantities, estimated costs and business justification. Responsibilities: The Operations department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Procurement verifies approvals before ordering. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Vendor Management Policy Department: Operations Purpose: This document explains the company's process for supplier management. Policy and Procedure: Vendors are evaluated on service quality, reliability, security and contractual compliance. Responsibilities: The Operations department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Renewal decisions are documented by procurement. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Invoice Processing Procedure Department: Finance Purpose: This document explains the company's process for supplier invoices. Policy and Procedure: Invoices are checked against purchase orders, supplier details and delivery records before payment. Responsibilities: The Finance department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Mismatches are returned for clarification. Review: The responsible department should review this guidance periodically and update it when business requirements change.",
+            "Expense Reimbursement Policy Department: Finance Purpose: This document explains the company's process for employee expenses. Policy and Procedure: Employees submit itemized receipts and business reasons for eligible expenses. Responsibilities: The Finance department is responsible for maintaining the process and ensuring that employees follow the documented requirements. Escalation: Managers approve claims before finance processing. Review: The responsible department should review this guidance periodically and update it when business requirements change."
+        ],
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.7020919329191578,
+            "context_precision": 0.9999999999666667,
+            "context_recall": 1.0
+        },
+        "source": "csv_document_10.csv"
+    }
+]

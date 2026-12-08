@@ -39,5 +39,10 @@ data/processed/*
 .DS_Store
 Thumbs.db
 
-data/raw/*
-data/processed/*
+# Local vector database
+data/qdrant/
+data/qdrant.lock
+
+# Agent audit logs
+reports/agent_audit.jsonl
+

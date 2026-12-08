@@ -1,0 +1,32 @@
+RAGAS EVALUATION SUMMARY
+========================
+
+Project: Enterprise AI Customer Intelligence & Operations Platform
+
+Evaluation Details:
+- Total questions evaluated: 25
+- Evaluation framework: RAGAS 0.4.4
+- LLM provider: OpenRouter
+- Model: openai/gpt-4o-mini
+- Embedding model: all-MiniLM-L6-v2
+
+Evaluation Metrics:
+- Faithfulness: 0.9300
+- Answer Relevancy: 0.7882
+- Context Precision: 0.9868
+- Context Recall: 1.0000
+
+Evaluation Result:
+- Faithfulness target: Above 0.85
+- Actual faithfulness: 0.93
+- Target achieved: Yes
+
+Observations:
+- Retrieved contexts covered the expected answers in this evaluation.
+- Context precision was high across the test questions.
+- Answer relevancy has room for improvement.
+- The evaluation used a 25-question golden dataset based on the project corpus.
+
+Output:
+reports/evaluations/ragas_evaluation.json
+
